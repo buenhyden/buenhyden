@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Hi,%20I'm%20Hyunyoun%20Jo&fontSize=70" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Hi,%20I'm%20buenhyden&fontSize=70" />
 
 <h2 align="center"> Let's Connect </h2>
 
@@ -6,7 +6,6 @@
 
 [![Blog](https://img.shields.io/badge/Blog-1EBC8F?style=flat-square&logo=github&logoColor=white)](https://buenhyden.github.io/)
 [![Email](https://img.shields.io/badge/chochyjj@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:chochyjj@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/hyunyoun-jo)
 
 </div>
 
@@ -18,7 +17,7 @@
 
 6년 5개월간 Python/NodeJS 백엔드와 플랫폼을 만들어왔습니다.
 
-공공기관 B2G/B2B SaaS, 안내방송 수어 전달 서비스(수어통), 멀티 클라우드 모니터링 등
+공공 SaaS, 음성 안내 알림 서비스, 멀티 클라우드 모니터링 등
 Azure, Naver Cloud Platform(NCP), On-Premise가 섞인 환경에서 설계부터 운영까지 직접 해왔습니다.
 
 처음에는 기능 구현이 전부였는데,
@@ -29,9 +28,9 @@ CI/CD는 NCP DevTools(Source Commit/Build/Deploy)와 GitHub Actions로 구축했
 모니터링은 Prometheus, Grafana, Alertmanager 조합을 씁니다.
 검색은 OpenSearch, 캐시는 Redis, 비동기는 Celery, ETL 파이프라인까지 직접 구성해서 운영 중입니다.
 
-공공 SaaS를 NCP 기반 MSA로 설계·출시하면서 CSAP, K-PaaS, 클라우드 서비스 확인제를 직접 취득했습니다.
+공공 SaaS를 NCP 기반 MSA로 설계·출시하면서 공공 클라우드 보안 인증 심사에 대응했습니다.
 인증 과정의 보안 요구사항을 아키텍처 수준에서 대응한 경험이 있습니다.
-수어통 앱 서비스를 4년간 운영하며 오·미발송률 약 75% 감소, 서비스 제공 시설 5배 확대를 이끌었고,
+음성 안내 알림 서비스를 운영하며 오·미발송률 약 75% 감소, 서비스 규모 5배 확대를 이끌었고,
 모니터링 표준화와 장애 대응 프로세스로 MTTR 약 30%를 줄였습니다.
 
 2024년 10월 이후에는 k3d·ArgoCD 기반 GitOps 쿠버네티스 플랫폼과
@@ -189,13 +188,13 @@ AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 
 <h3 align="center"> 실무 경험 </h3>
 
 - **공공 MSA SaaS 플랫폼 구축** (2023.04 ~ 2024.09, 18개월) — Backend/Platform  
-  NCP VPC, NKS(Kubernetes) 위에서 B2G/B2B SaaS를 MSA로 설계했습니다. CSAP, K-PaaS, 클라우드 서비스 확인제를 획득했습니다.  
+  NCP VPC, NKS(Kubernetes) 위에서 B2G/B2B SaaS를 MSA로 설계했고, 서비스는 공공 클라우드 보안 인증을 획득했습니다.  
   HPA(CPU/메모리) 기반 자동 스케일링, PDB(minAvailable 80%), Anti-Affinity로 Pod/Node 가용성을 확보했고,
   API Gateway(인증/Rate-limit/Quota)도 직접 구축했습니다. On-Premise에서는 Harbor, Minikube, Docker 기반 K8s 테스트 환경을 별도로 만들었습니다.
 
-- **안내방송 수어 전달 서비스(수어통)** (2021.07 ~ 2024.09, 총 41개월) — Backend/Platform  
-  안내방송을 수어로 전달하는 앱 서비스를 4년간 운영했습니다.  
-  카카오 알림톡 연동과 STT 연계 파이프라인 개선으로 오·미발송률 약 75% 감소, 서비스 제공 시설 5배 확대를 달성했습니다.
+- **음성 안내 알림 서비스** (2021.07 ~ 2024.09) — Backend/Platform  
+  음성 안내를 문자와 접근성 콘텐츠로 전달하는 서비스를 운영했습니다.  
+  메신저 알림 연동과 STT 연계 파이프라인 개선으로 오·미발송률 약 75% 감소, 서비스 규모 5배 확대를 달성했습니다.
   DB 인덱스 최적화와 런타임 마이그레이션으로 처리 효율과 안정성을 높였습니다.
 
 - **멀티 클라우드 SRE 모니터링 구축** (2021.09 ~ 2022.02, 2022.09 ~ 2023.06, 총 16개월) — Backend/Platform  
@@ -219,10 +218,10 @@ AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 
   멀티미디어 제작 플랫폼을 AWS PoC에서 시작해 Azure 기반으로 마이그레이션했습니다.  
   제작물 CRUD, 로그/상태 관리 기능을 개발하고 Nginx 업스트림 가중치 조정으로 제작 건수를 2배 늘렸습니다.
 
-- **배리어프리 키오스크 및 웹 서비스** (2022.07 ~ 2023.02, 2023.07 ~ 2024.01, 총 15개월) — Backend/Platform  
-  문화/공공 시설 대상 멀티모달(음성/텍스트/시각) 안내 서비스 백엔드를 구축했습니다.  
+- **접근성 전시 안내 서비스** (2020.07 ~ 2024.01) — Backend/Platform  
+  전시 시설용 안내 서비스 백엔드를 구축했습니다.  
   Django API를 ExpressJS로 리팩토링하고, Prometheus/Alertmanager 알림 체계, Nginx 로드 밸런싱을 구축했습니다.  
-  성능 기준(DAU 약 1만, 피크 QPS 200~250, 5xx < 0.5%, 캐시 히트율 85% 이상)을 달성하며 납품 실적을 4배로 늘렸습니다.
+  성능 기준(5xx < 0.5%, 캐시 히트율 85% 이상)을 달성했습니다.
 
 <h3 align="center"> 개인 프로젝트 </h3>
 
@@ -245,9 +244,9 @@ AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 
 
 | 구분 | 실무 성과 | 수치 |
 |:---:|:---|:---:|
-| 인증/규제 | CSAP 인증 획득(2024.07), K-PaaS 호환성, 클라우드 서비스 확인제 | -- |
-| 시스템 안정성 | 오·미발송률 감소 — 수어통 발송 파이프라인 개선 | 약 75% 감소 |
-| 서비스 확대 | 서비스 제공 시설 확대 — 수어통 | 5배 |
+| 인증/규제 | 공공 클라우드 보안 인증 대응 | -- |
+| 시스템 안정성 | 오·미발송률 감소 — 음성 안내 발송 파이프라인 개선 | 약 75% 감소 |
+| 서비스 확대 | 서비스 규모 확대 — 음성 안내 알림 서비스 | 5배 |
 | 운영 효율 | MTTR 단축 — Prometheus/Grafana 모니터링 표준화 | 30% 단축 |
 | 개발 생산성 | 등록 시간 단축 — 레거시 Django 개선 | 약 50% 단축 |
 | 업무 처리 | 작업 공정 단축 — Celery 비동기 도입 | 약 30% 단축 |
