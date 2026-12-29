@@ -1,22 +1,20 @@
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=header" />
-
-<h1 align="center">Hi, I'm buenhyden</h1>
+<h1 align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/hero-dark.svg" />
+  <img width="100%" alt="buenhyden" src="./profile/hero-light.svg" />
+</picture>
+</h1>
 
 <p align="center"><b>AI Engineer · Backend Developer · Data Engineer · FDE</b></p>
 
 <div align="center">
 
-[![기술 블로그](https://img.shields.io/badge/Blog-1EBC8F?style=flat-square&logo=github&logoColor=white)](https://buenhyden.github.io/)
-[![이메일 보내기](https://img.shields.io/badge/chochyjj@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:chochyjj@gmail.com)
+[![기술 블로그](https://img.shields.io/badge/Blog-1C273B?style=flat-square&logo=github&logoColor=93B2D6)](https://buenhyden.github.io/)
+[![이메일 보내기](https://img.shields.io/badge/chochyjj@gmail.com-1C273B?style=flat-square&logo=gmail&logoColor=93B2D6)](mailto:chochyjj@gmail.com)
 
 </div>
 
----
-
-<h2 align="center"> 소개 </h2>
-
-
-<div>
+## 소개
 
 6년 5개월간 Python·NodeJS 백엔드 개발, STT 결과를 다루는 데이터 파이프라인, 음성 AI(STT) 연동과 고객 현장 적용을 함께 맡아 왔습니다.
 
@@ -38,16 +36,10 @@ CI/CD는 NCP DevTools(Source Commit/Build/Deploy)와 GitHub Actions로, 모니�
 Claude Code·Codex 같은 AI 코딩 에이전트와 사람이 같은 규칙으로 일하도록
 AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 적용하고 있습니다.
 
-</div>
-
----
-
-<h2 align="center"> 주요 성과 </h2>
-
-<div align="center">
+## 주요 성과
 
 | 구분 | 실무 성과 | 수치 |
-|:---:|:---|:---:|
+|:---|:---|---:|
 | AI 연동 | 오·미발송률 감소 — 음성 안내 알림 서비스(STT 엔진 변경, 발송 로직 개선) | 약 75% 감소 |
 | 서비스 확대 | 서비스 규모 확대 — 음성 안내 알림 서비스 | 5배 |
 | 데이터 처리 | 분석 리드타임 단축 — STT 결과·발송 오류 분석 파이프라인 | 약 25% 단축 |
@@ -61,13 +53,9 @@ AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 
 | 개인 인프라 | k3d·ArgoCD GitOps 플랫폼 + Docker Compose 홈 인프라 자체 구축 | 13개 계층 |
 | 지식 공유 | 기술 블로그 운영 및 장애 대응 문서화 | -- |
 
-</div>
+## 주요 프로젝트
 
----
-
-<h2 align="center"> 주요 프로젝트 </h2>
-
-<h3> 실무 경험 </h3>
+### 실무 경험
 
 <details>
 <summary><b>실무 프로젝트 10건 펼치기</b></summary>
@@ -116,7 +104,7 @@ AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 
 
 </details>
 
-<h3> 개인 프로젝트 </h3>
+### 개인 프로젝트
 
 - **[hy-home.k8s](https://github.com/buenhyden/hy-home.k8s)** (2025.11 ~ 현재): k3d(k3s) 멀티노드 클러스터를 ArgoCD App-of-Apps·ApplicationSet으로 선언형 관리합니다. Traefik·MetalLB, External Secrets Operator·OpenBao로 시크릿을 Git 밖에서 주입합니다. Istio 서비스 메시(mTLS)·Kiali, Argo Rollouts 카나리 배포와 AnalysisTemplate 자동 판정, cert-manager 인증서 관리를 적용했습니다.
 - **[hy-home.docker](https://github.com/buenhyden/hy-home.docker)** (2025.11 ~ 현재): 게이트웨이·인증·데이터·관측성·AI 등 13개 계층으로 나눈 Docker Compose 홈 인프라입니다. 이미지 태그 고정, cosign 서명, CI 품질 게이트와 CodeQL·Grype·SBOM 공급망 검사를 적용했습니다. pgBackRest·restic으로 Cloudflare R2 오프사이트 백업을 하고 PITR(시점 복구) 리허설을 통과했습니다. SearXNG·Crawl4AI·Firecrawl 검색 게이트웨이에 에이전트별 요청 한도를 두었습니다.
@@ -127,64 +115,50 @@ AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 
 - **[hy-home.Learned](https://github.com/buenhyden/hy-home.Learned)** (2025.11 ~ 현재): Python·uv 기반으로 날짜별 학습 노트와 실험을 다시 실행할 수 있게 관리합니다.
 - **AI 에이전트 협업 프로젝트 템플릿** (2026.02 ~ 현재, 비공개 저장소): AGENTS.md·CLAUDE.md 진입점, Claude·Codex 어댑터, 문서 계약과 검증 스크립트를 CI와 연결한 SDLC 템플릿입니다. hy-home.llm-wiki도 이 템플릿으로 시작했습니다.
 
----
+## 기술 스택
 
-<h2 align="center"> 기술 스택 </h2>
-
-<h3 align="center"> 실무 숙련 (Production-Ready) </h3>
-
-<div align="center">
+### 실무 숙련 (Production-Ready)
 
 **Backend & API**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1C273B?style=flat-square&logo=python&logoColor=93B2D6) ![FastAPI](https://img.shields.io/badge/FastAPI-1C273B?style=flat-square&logo=fastapi&logoColor=93B2D6) ![Django](https://img.shields.io/badge/Django-1C273B?style=flat-square&logo=django&logoColor=93B2D6) ![Flask](https://img.shields.io/badge/Flask-1C273B?style=flat-square&logo=flask&logoColor=93B2D6) ![Node.js](https://img.shields.io/badge/Node.js-1C273B?style=flat-square&logo=node.js&logoColor=93B2D6) ![Express](https://img.shields.io/badge/Express-1C273B?style=flat-square&logo=express&logoColor=93B2D6) ![Sequelize](https://img.shields.io/badge/Sequelize-1C273B?style=flat-square&logo=sequelize&logoColor=93B2D6) ![Celery](https://img.shields.io/badge/Celery-1C273B?style=flat-square&logo=celery&logoColor=93B2D6)
 
 **Cloud & Infrastructure**  
-![NCP](https://img.shields.io/badge/Naver_Cloud-03C75A?style=flat-square&logo=naver&logoColor=white) ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Harbor](https://img.shields.io/badge/Harbor-60B932?style=flat-square&logo=harbor&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![GitHub_Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![NCP](https://img.shields.io/badge/Naver_Cloud-1C273B?style=flat-square&logo=naver&logoColor=93B2D6) ![Azure](https://img.shields.io/badge/Microsoft_Azure-1C273B?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-1C273B?style=flat-square&logo=docker&logoColor=93B2D6) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1C273B?style=flat-square&logo=kubernetes&logoColor=93B2D6) ![Harbor](https://img.shields.io/badge/Harbor-1C273B?style=flat-square&logo=harbor&logoColor=93B2D6) ![Nginx](https://img.shields.io/badge/Nginx-1C273B?style=flat-square&logo=nginx&logoColor=93B2D6) ![GitHub_Actions](https://img.shields.io/badge/GitHub_Actions-1C273B?style=flat-square&logo=githubactions&logoColor=93B2D6)
 
 **Databases & Observability**  
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-1C273B?style=flat-square&logo=mysql&logoColor=93B2D6) ![MariaDB](https://img.shields.io/badge/MariaDB-1C273B?style=flat-square&logo=mariadb&logoColor=93B2D6) ![MongoDB](https://img.shields.io/badge/MongoDB-1C273B?style=flat-square&logo=mongodb&logoColor=93B2D6) ![Redis](https://img.shields.io/badge/Redis-1C273B?style=flat-square&logo=redis&logoColor=93B2D6) ![OpenSearch](https://img.shields.io/badge/OpenSearch-1C273B?style=flat-square&logo=opensearch&logoColor=93B2D6) ![Prometheus](https://img.shields.io/badge/Prometheus-1C273B?style=flat-square&logo=prometheus&logoColor=93B2D6) ![Grafana](https://img.shields.io/badge/Grafana-1C273B?style=flat-square&logo=grafana&logoColor=93B2D6)
 
 **Data Engineering & Analysis**  
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-</div>
+![NumPy](https://img.shields.io/badge/NumPy-1C273B?style=flat-square&logo=numpy&logoColor=93B2D6) ![Pandas](https://img.shields.io/badge/Pandas-1C273B?style=flat-square&logo=pandas&logoColor=93B2D6) ![Pytest](https://img.shields.io/badge/Pytest-1C273B?style=flat-square&logo=pytest&logoColor=93B2D6) ![Jupyter](https://img.shields.io/badge/Jupyter-1C273B?style=flat-square&logo=jupyter&logoColor=93B2D6)
 
 <details>
 <summary><b>탐구 및 학습 중인 기술 펼치기</b></summary>
 
-<div align="center">
-
 **AI & ML (AI Agents & LLMOps)**  
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-000000?style=flat-square&logo=langchain&logoColor=white) ![CrewAI](https://img.shields.io/badge/CrewAI-FF4B4B?style=flat-square&logo=crewai&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-4B4BFF?style=flat-square&logo=anthropic&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Hugging_Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-1C273B?style=flat-square&logo=ollama&logoColor=93B2D6) ![Qdrant](https://img.shields.io/badge/Qdrant-1C273B?style=flat-square&logo=qdrant&logoColor=93B2D6) ![LangChain](https://img.shields.io/badge/LangChain-1C273B?style=flat-square&logo=langchain&logoColor=93B2D6) ![LangGraph](https://img.shields.io/badge/LangGraph-1C273B?style=flat-square&logo=langchain&logoColor=93B2D6) ![CrewAI](https://img.shields.io/badge/CrewAI-1C273B?style=flat-square&logo=crewai&logoColor=93B2D6) ![MCP](https://img.shields.io/badge/MCP-1C273B?style=flat-square&logo=anthropic&logoColor=93B2D6)
+![PyTorch](https://img.shields.io/badge/PyTorch-1C273B?style=flat-square&logo=pytorch&logoColor=93B2D6) ![TensorFlow](https://img.shields.io/badge/TensorFlow-1C273B?style=flat-square&logo=tensorflow&logoColor=93B2D6) ![Hugging_Face](https://img.shields.io/badge/Hugging_Face-1C273B?style=flat-square&logo=huggingface&logoColor=93B2D6)
 
 **Data & Streaming**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=flat-square&logo=influxdb&logoColor=white) ![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1C273B?style=flat-square&logo=postgresql&logoColor=93B2D6) ![Kafka](https://img.shields.io/badge/Apache_Kafka-1C273B?style=flat-square&logo=apachekafka&logoColor=93B2D6) ![InfluxDB](https://img.shields.io/badge/InfluxDB-1C273B?style=flat-square&logo=influxdb&logoColor=93B2D6) ![Airflow](https://img.shields.io/badge/Apache_Airflow-1C273B?style=flat-square&logo=apacheairflow&logoColor=93B2D6) ![n8n](https://img.shields.io/badge/n8n-1C273B?style=flat-square&logo=n8n&logoColor=93B2D6) ![Polars](https://img.shields.io/badge/Polars-1C273B?style=flat-square&logo=polars&logoColor=93B2D6)
 
 **Languages & Backend**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring_Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Java](https://img.shields.io/badge/Java-1C273B?style=flat-square&logo=openjdk&logoColor=93B2D6) ![Spring_Boot](https://img.shields.io/badge/Spring_Boot-1C273B?style=flat-square&logo=springboot&logoColor=93B2D6) ![Go](https://img.shields.io/badge/Go-1C273B?style=flat-square&logo=go&logoColor=93B2D6) ![Rust](https://img.shields.io/badge/Rust-1C273B?style=flat-square&logo=rust&logoColor=93B2D6)
 
 **Frontend (Full-stack Path)**  
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind_CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white)
+![React](https://img.shields.io/badge/React-1C273B?style=flat-square&logo=react&logoColor=93B2D6) ![Next.js](https://img.shields.io/badge/Next.js-1C273B?style=flat-square&logo=next.js&logoColor=93B2D6) ![TypeScript](https://img.shields.io/badge/TypeScript-1C273B?style=flat-square&logo=typescript&logoColor=93B2D6) ![Tailwind_CSS](https://img.shields.io/badge/Tailwind_CSS-1C273B?style=flat-square&logo=tailwindcss&logoColor=93B2D6) ![Zustand](https://img.shields.io/badge/Zustand-1C273B?style=flat-square&logo=react&logoColor=93B2D6)
 
 **Advanced OPS & GitOps**  
-![AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=flat-square) ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white) ![Istio](https://img.shields.io/badge/Istio-466BB0?style=flat-square&logo=istio&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white) ![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white) ![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![OpenBao](https://img.shields.io/badge/OpenBao-2B2B2B?style=flat-square&logo=vault&logoColor=white) ![Loki](https://img.shields.io/badge/Loki-F46800?style=flat-square&logo=grafana&logoColor=white) ![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white)
+![AWS](https://img.shields.io/badge/Amazon_AWS-1C273B?style=flat-square) ![ArgoCD](https://img.shields.io/badge/ArgoCD-1C273B?style=flat-square&logo=argo&logoColor=93B2D6) ![Istio](https://img.shields.io/badge/Istio-1C273B?style=flat-square&logo=istio&logoColor=93B2D6) ![Helm](https://img.shields.io/badge/Helm-1C273B?style=flat-square&logo=helm&logoColor=93B2D6) ![Traefik](https://img.shields.io/badge/Traefik-1C273B?style=flat-square&logo=traefikproxy&logoColor=93B2D6) ![OpenTofu](https://img.shields.io/badge/OpenTofu-1C273B?style=flat-square&logo=opentofu&logoColor=93B2D6) ![Terraform](https://img.shields.io/badge/Terraform-1C273B?style=flat-square&logo=terraform&logoColor=93B2D6) ![OpenBao](https://img.shields.io/badge/OpenBao-1C273B?style=flat-square&logo=vault&logoColor=93B2D6) ![Loki](https://img.shields.io/badge/Loki-1C273B?style=flat-square&logo=grafana&logoColor=93B2D6) ![MinIO](https://img.shields.io/badge/MinIO-1C273B?style=flat-square&logo=minio&logoColor=93B2D6)
 
 **Auth & Security**  
-![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white) ![OAuth2_Proxy](https://img.shields.io/badge/OAuth2_Proxy-EB5424?style=flat-square&logo=auth0&logoColor=white)
-
-</div>
+![Keycloak](https://img.shields.io/badge/Keycloak-1C273B?style=flat-square&logo=keycloak&logoColor=93B2D6) ![OAuth2_Proxy](https://img.shields.io/badge/OAuth2_Proxy-1C273B?style=flat-square&logo=auth0&logoColor=93B2D6)
 
 </details>
 
----
-
-<h2 align="center"> 요즘 집중하고 있는 것들 </h2>
+## 요즘 집중하고 있는 것들
 
 <details>
 <summary><b>학습 주제와 목표 펼치기</b></summary>
-
-<div>
 
 실무 경험을 다듬으면서, 새로운 기술 영역을 병행 학습하고 있습니다.
 
@@ -251,13 +225,9 @@ AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 
 | React Query + Zustand | 서버 상태 관리 패턴 학습 |
 | API Contract 설계 | UX 관점에서 백엔드 API 설계 훈련 |
 
-</div>
-
 </details>
 
----
-
-<h2 align="center"> 최신 기술 블로그 </h2>
+## 최신 기술 블로그
 
 <!-- BLOG-POST-LIST:START -->
 - [Git에 적은 상태와 클러스터가 어긋났을 때](https://buenhyden.github.io/ko/entries/gitops-reconciliation/) (2026-12-29)
@@ -267,9 +237,7 @@ AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 
 - [인덱스 순서를 정하기 전에 쿼리부터 본다](https://buenhyden.github.io/ko/entries/sql-index-design/) (2026-12-24)
 <!-- BLOG-POST-LIST:END -->
 
----
-
-<h2 align="center"> GitHub Stats </h2>
+## GitHub Stats
 
 <div align="center">
 
@@ -283,8 +251,8 @@ AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph-sigma-two.vercel.app/graph?username=buenhyden&hide_border=true&custom_title=Contribution%20Graph&theme=github-dark" />
-  <img width="100%" alt="최근 31일 GitHub 활동 그래프" src="https://github-readme-activity-graph-sigma-two.vercel.app/graph?username=buenhyden&hide_border=true&custom_title=Contribution%20Graph&theme=github-light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph-sigma-two.vercel.app/graph?username=buenhyden&hide_border=true&custom_title=Contribution%20Graph&bg_color=0B0F17&title_color=E2E8F0&color=A0AFC2&line=93B2D6&point=A0AFC2" />
+  <img width="100%" alt="최근 31일 GitHub 활동 그래프" src="https://github-readme-activity-graph-sigma-two.vercel.app/graph?username=buenhyden&hide_border=true&custom_title=Contribution%20Graph&bg_color=FAF8F5&title_color=1C1917&color=57534E&line=8B6B4A&point=57534E" />
 </picture>
 
 </div>
