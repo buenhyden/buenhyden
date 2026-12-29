@@ -118,10 +118,13 @@ AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 
 
 <h3> 개인 프로젝트 </h3>
 
-- **[hy-home.k8s](https://github.com/buenhyden/hy-home.k8s)** (2025.11 ~ 현재): k3d(k3s) 멀티노드 클러스터를 ArgoCD App-of-Apps·ApplicationSet으로 선언형 관리합니다. Traefik·MetalLB, External Secrets Operator·OpenBao로 시크릿을 Git 밖에서 주입합니다. Istio 1.31 서비스 메시(mTLS)·Kiali, Argo Rollouts 카나리 배포와 AnalysisTemplate 자동 판정, cert-manager 인증서 관리를 적용했습니다.
-- **[hy-home.docker](https://github.com/buenhyden/hy-home.docker)** (2025.11 ~ 현재): 게이트웨이·인증·데이터·관측성·AI 등 13개 계층으로 나눈 Docker Compose 홈 인프라입니다. 이미지 태그 고정, cosign 서명, CI 품질 게이트와 CodeQL·Grype·SBOM 공급망 검사를 적용했습니다. pgBackRest·restic으로 Cloudflare R2 오프사이트 백업을 하고 PITR(시점 복구) 리허설을 통과했습니다. SearXNG·Crawl4AI·Firecrawl 검색 게이트웨이에 에이전트별 요청 한도를 두고, Hermes 리서치 보고서를 n8n 정기 메일로 발송합니다.
+- **[hy-home.k8s](https://github.com/buenhyden/hy-home.k8s)** (2025.11 ~ 현재): k3d(k3s) 멀티노드 클러스터를 ArgoCD App-of-Apps·ApplicationSet으로 선언형 관리합니다. Traefik·MetalLB, External Secrets Operator·OpenBao로 시크릿을 Git 밖에서 주입합니다. Istio 서비스 메시(mTLS)·Kiali, Argo Rollouts 카나리 배포와 AnalysisTemplate 자동 판정, cert-manager 인증서 관리를 적용했습니다.
+- **[hy-home.docker](https://github.com/buenhyden/hy-home.docker)** (2025.11 ~ 현재): 게이트웨이·인증·데이터·관측성·AI 등 13개 계층으로 나눈 Docker Compose 홈 인프라입니다. 이미지 태그 고정, cosign 서명, CI 품질 게이트와 CodeQL·Grype·SBOM 공급망 검사를 적용했습니다. pgBackRest·restic으로 Cloudflare R2 오프사이트 백업을 하고 PITR(시점 복구) 리허설을 통과했습니다. SearXNG·Crawl4AI·Firecrawl 검색 게이트웨이에 에이전트별 요청 한도를 두었습니다.
 - **[vault-related-notes](https://github.com/buenhyden/vault-related-notes)** (2026.11 ~ 현재, v0.6.0): 열린 노트와 의미가 가까운 노트를 Qdrant 색인에서 찾아 보여 주는 TypeScript 기반 Obsidian 플러그인입니다. Ollama 임베딩과 로컬 의미 검색 CLI를 연동하고, GitHub Actions로 CI와 릴리스를 자동화했습니다.
 - **hy-home.llm-wiki** (2026.12 ~ 현재, 개발 중, 비공개 저장소): Git 저장소 문서를 수집·임베딩해 찾아 주는 지식 위키입니다. FastAPI·PostgreSQL 기반 API에 Ollama 임베딩과 Qdrant 벡터 검색을 단어 검색과 결합하고, 로컬 LLM으로 질문을 다른 검색어로 바꿔 찾습니다. 평가 질문 세트로 검색 품질을 측정합니다.
+- **[buenhyden.github.io](https://github.com/buenhyden/buenhyden.github.io)** (2025.01 ~ 현재): Next.js·TypeScript 정적 내보내기로 만든 한국어·영어 기술 블로그입니다. 검색 색인 생성, 콘텐츠 검사, GitHub Pages 배포와 릴리스를 GitHub Actions로 자동화했습니다.
+- **디자인 시스템** (2026.12 ~ 현재, 비공개 저장소): 디자인 토큰과 웹·모바일·데스크톱 UI를 npm 패키지로 배포합니다. 기술 블로그의 화면에도 이 패키지를 사용합니다.
+- **[hy-home.Learned](https://github.com/buenhyden/hy-home.Learned)** (2025.11 ~ 현재): Python·uv 기반으로 날짜별 학습 노트와 실험을 다시 실행할 수 있게 관리합니다.
 - **AI 에이전트 협업 프로젝트 템플릿** (2026.02 ~ 현재, 비공개 저장소): AGENTS.md·CLAUDE.md 진입점, Claude·Codex 어댑터, 문서 계약과 검증 스크립트를 CI와 연결한 SDLC 템플릿입니다. hy-home.llm-wiki도 이 템플릿으로 시작했습니다.
 
 ---
