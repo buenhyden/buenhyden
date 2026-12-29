@@ -5,7 +5,7 @@
 </picture>
 </h1>
 
-<p align="center"><b>AI Engineer · Backend Developer · Data Engineer · FDE</b></p>
+<p align="center"><b>AI Engineer · Backend Developer · Data Engineer · DevOps Engineer · FDE</b></p>
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 ## 소개
 
-6년 5개월간 Python·NodeJS 백엔드 개발, STT 결과를 다루는 데이터 파이프라인, 음성 AI(STT) 연동과 고객 현장 적용을 함께 맡아 왔습니다.
+6년 5개월간 Python·NodeJS 백엔드 개발, STT 결과를 다루는 데이터 파이프라인, 음성 AI(STT) 연동, 멀티 클라우드 운영과 고객 현장 적용을 함께 맡아 왔습니다.
 
 - **AI Engineer**: 음성 안내 알림 서비스에서 STT 엔진 변경과 발송 로직 개선에 참여해 오·미발송률 약 75% 감소, 서비스 규모 5배 확대에 기여했습니다.
   개인 프로젝트에서는 로컬 LLM·임베딩·벡터 검색으로 지식 검색 서비스를 만들고 있습니다.
@@ -24,10 +24,10 @@
   공공 SaaS를 NCP 기반 MSA로 설계·출시하면서 공공 클라우드 보안 인증 심사의 기술 대응을 총괄했습니다.
 - **Data Engineer**: STT 결과와 오·미발송 데이터를 분석하는 ETL 파이프라인을 단독 구축해 분석 리드타임을 약 25% 줄였습니다.
   MySQL → MariaDB 마이그레이션을 수행했고, MySQL·MongoDB와 OpenSearch 동기화, 검색 고도화에도 참여했습니다.
+- **DevOps Engineer**: Azure, Naver Cloud Platform(NCP), On-Premise가 섞인 환경을 운영하며 CI/CD를 NCP DevTools(Source Commit/Build/Deploy)와 GitHub Actions로 구축했습니다.
+  Prometheus·Grafana로 모니터링을 표준화하고, 장애 대응 체계를 세워 MTTR을 약 30% 줄였습니다.
 - **FDE(Forward Deployed Engineer)**: 공공기관·전시 시설 등 고객 환경에 맞춰 서비스를 적용하고 운영했습니다.
   기관별 테넌시·접속 정책과 외부 협력사 시스템 연동을 구현했습니다.
-
-서비스는 Azure, Naver Cloud Platform(NCP), On-Premise가 섞인 환경에서 운영했고, CI/CD는 NCP DevTools(Source Commit/Build/Deploy)와 GitHub Actions로 구축했습니다.
 
 ## 주요 성과
 
@@ -47,7 +47,7 @@
 
 ## 실무 프로젝트
 
-- **공공 MSA SaaS 플랫폼 구축** (2023.04 ~ 2024.09, 18개월) — Backend/Platform, FDE(기관별 적용·인증 대응)  
+- **공공 MSA SaaS 플랫폼 구축** (2023.04 ~ 2024.09, 18개월) — Backend/Platform, DevOps(쿠버네티스·CI/CD), FDE(기관별 적용·인증 대응)  
   NCP VPC, NKS(Kubernetes) 위에서 B2G/B2B SaaS를 MSA로 설계·구현했고, 공공 클라우드 보안 인증 취득 과정의 기술 대응을 총괄했습니다.  
   테넌시 분리, 서킷 브레이커, API Gateway(인증/Rate-limit/Quota)를 구현하고, HPA(CPU/메모리)·PDB(minAvailable 80%)·Anti-Affinity로 가용성을 확보했습니다.  
   On-Premise에는 Harbor, Minikube, Docker 기반 K8s 테스트 환경을 따로 만들었습니다.
@@ -68,7 +68,7 @@
 <details>
 <summary><b>다른 실무 프로젝트 6건 펼치기</b></summary>
 
-- **장애 대응 체계 구축** (2024.01 ~ 2024.03, 3개월) — Owner  
+- **장애 대응 체계 구축** (2024.01 ~ 2024.03, 3개월) — Owner, DevOps(장애 대응)  
   On-Premise, Azure, NCP에 분산된 서비스의 장애 유형을 분류하고 SEV 등급을 정의했습니다.  
   분류, 전파, 복구, 보고 절차를 문서화해 전사 공통 프로세스로 정착시키고 장애 복구 시간(MTTR)을 약 30% 단축했습니다.
 
@@ -81,7 +81,7 @@
   스마트폰과 웨어러블 기기에 재난 알림을 보내는 백엔드를 개발했습니다.  
   재난 경보(CAP) 전처리 서버, Watchdog, FCM 알림 서버를 구현하고 Azure에서 운영했습니다.
 
-- **멀티 클라우드 모니터링 구축** (2021.09 ~ 2022.02, 2022.09 ~ 2023.06, 총 16개월) — Backend/Platform  
+- **멀티 클라우드 모니터링 구축** (2021.09 ~ 2022.02, 2022.09 ~ 2023.06, 총 16개월) — Backend/Platform, DevOps(모니터링)  
   Azure, NCP, On-Premise 혼합 환경의 모니터링을 Prometheus, Grafana, Alertmanager로 표준화했습니다.  
   Exporter(Node, Blackbox) 설치부터 대시보드, 알림 룰까지 구성해 모니터링 범위를 300% 확대했습니다.
 
