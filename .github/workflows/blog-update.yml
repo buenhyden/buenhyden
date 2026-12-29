@@ -1,47 +1,81 @@
-name: "🔄 Update Blog"
+name: "🔄 Update Profile"
 
 on:
   schedule:
-    - cron: '0 0 * * *' # 매일 정각 자동 실행 (Daily Run)
-  workflow_dispatch:    # 수동 실행 지원 (Manual Trigger)
+    - cron: '17 0 * * *' # 매일 09:17 KST (정각은 실행이 밀리기 쉬움)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-profile
 
 jobs:
   update:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write # 레포지토리에 커밋할 수 있는 권한 부여
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4      
+      - uses: actions/checkout@v7
 
-      # 1. Python 환경 구축 및 품질 관리 (Quality Control)
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
-          python-version: '3.10'
+          python-version: '3.14'
 
-      - name: Install dependencies
-        run: pip install feedparser requests ruff
+      - run: pip install feedparser ruff
 
-      - name: Lint with Ruff
-        # 스크립트의 코드 품질 검사 수행 (정적 분석)
-        run: ruff check scripts/update_readme.py 
+      - run: ruff check scripts/update_readme.py
 
-      # 2. 블로그 포스트 동기화 스크립트 실행 (환경 변수 주입)
-      - name: Run update script
+      - name: Update blog posts
         env:
-          # RSS 피드 주소를 환경 변수로 관리 (Config as Code)
-          RSS_URL: "https://buenhyden.github.io/index.xml" 
+          RSS_URL: "https://buenhyden.github.io/feed.xml"
         run: python scripts/update_readme.py
 
-      # 3. 모든 변경 사항 통합 커밋 및 푸시 (Unified Commit)
-      - name: Commit and Push
+      # 카드는 저장소에 SVG로 저장한다. 조회에 실패하면 이전 카드를 그대로 둔다.
+      - name: Stats card (light)
+        if: ${{ !cancelled() }}
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=buenhyden&show_icons=true&hide_rank=true&hide_border=true&hide=contribs&custom_title=GitHub%20Stats&disable_animations=true&theme=default
+          path: profile/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Stats card (dark)
+        if: ${{ !cancelled() }}
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=buenhyden&show_icons=true&hide_rank=true&hide_border=true&hide=contribs&custom_title=GitHub%20Stats&disable_animations=true&theme=github_dark
+          path: profile/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Top languages card (light)
+        if: ${{ !cancelled() }}
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=buenhyden&layout=compact&langs_count=5&hide_border=true&disable_animations=true&theme=default
+          path: profile/top-langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Top languages card (dark)
+        if: ${{ !cancelled() }}
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=buenhyden&layout=compact&langs_count=5&hide_border=true&disable_animations=true&theme=github_dark
+          path: profile/top-langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Commit and push
+        if: ${{ !cancelled() }}
         run: |
-          git config --global user.name 'github-actions[bot]'
-          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          # 리드미 파일만 추가
-          git add README.md 
-          if ! git diff --staged --quiet; then
-            git commit -m "docs: sync latest blog posts and metrics [skip ci]"
-            git push
-          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md profile
+          git diff --staged --quiet && exit 0
+          git commit -m "docs: sync latest blog posts and stats [skip ci]"
+          git push
