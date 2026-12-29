@@ -27,38 +27,25 @@
 - **FDE(Forward Deployed Engineer)**: 공공기관·전시 시설 등 고객 환경에 맞춰 서비스를 적용하고 운영했습니다.
   기관별 테넌시·접속 정책과 외부 협력사 시스템 연동을 구현했습니다.
 
-Azure, Naver Cloud Platform(NCP), On-Premise가 섞인 환경에서 서비스를 운영했습니다.
-CI/CD는 NCP DevTools(Source Commit/Build/Deploy)와 GitHub Actions로, 모니터링은 Prometheus·Grafana·Alertmanager로 구축했고,
-장애 대응 프로세스를 정립해 MTTR을 약 30% 줄였습니다.
-
-2025년 11월부터는 개인 프로젝트로 k3d·ArgoCD 기반 GitOps 쿠버네티스 플랫폼과
-13개 계층으로 나눈 Docker Compose 홈 인프라를 설계·운영하고 있습니다.
-Claude Code·Codex 같은 AI 코딩 에이전트와 사람이 같은 규칙으로 일하도록
-AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 적용하고 있습니다.
+서비스는 Azure, Naver Cloud Platform(NCP), On-Premise가 섞인 환경에서 운영했고, CI/CD는 NCP DevTools(Source Commit/Build/Deploy)와 GitHub Actions로 구축했습니다.
 
 ## 주요 성과
 
-| 구분 | 실무 성과 | 수치 |
-|:---|:---|---:|
-| AI 연동 | 오·미발송률 감소 — 음성 안내 알림 서비스(STT 엔진 변경, 발송 로직 개선) | 약 75% 감소 |
-| 서비스 확대 | 서비스 규모 확대 — 음성 안내 알림 서비스 | 5배 |
-| 데이터 처리 | 분석 리드타임 단축 — STT 결과·발송 오류 분석 파이프라인 | 약 25% 단축 |
-| 검색 품질 | 검색 오탐률 감소 — OpenSearch 도입 및 매핑/분석기 튜닝 | 약 30% 감소 |
-| 개발 생산성 | 등록 시간 단축 — 제작 플랫폼 현대화 | 약 50% 단축 |
-| 업무 처리 | 작업 공정 단축 — 제작 플랫폼 현대화 | 약 30% 단축 |
-| 제작 효율 | 제작 효율 향상 — 제작 플랫폼 초기 개발 | 약 2배 |
-| 운영 효율 | MTTR 단축 — 장애 대응 체계 구축 | 약 30% 단축 |
-| 모니터링 | 모니터링 범위 확대 — 멀티 클라우드 모니터링 표준화 | 300% 확대 |
-| 인증/규제 | 공공 클라우드 보안 인증 기술 대응 총괄 | -- |
-| 개인 인프라 | k3d·ArgoCD GitOps 플랫폼 + Docker Compose 홈 인프라 자체 구축 | 13개 계층 |
-| 지식 공유 | 기술 블로그 운영 및 장애 대응 문서화 | -- |
+실무 프로젝트에서 낸 성과입니다.
 
-## 주요 프로젝트
+| 성과 | 수치 | 프로젝트 |
+|:---|---:|:---|
+| 오·미발송률 감소 (STT 엔진 변경, 발송 로직 개선) | 약 75% 감소 | 음성 안내 알림 서비스 |
+| 서비스 규모 확대 | 5배 | 음성 안내 알림 서비스 |
+| 분석 리드타임 단축 | 약 25% 단축 | 음성/언어 데이터 분석 파이프라인 |
+| 등록 시간 단축 | 약 50% 단축 | 제작 플랫폼 현대화 |
+| 작업 공정 단축 | 약 30% 단축 | 제작 플랫폼 현대화 |
+| 검색 오탐률 감소 (OpenSearch 도입, 매핑/분석기 튜닝) | 약 30% 감소 | 제작 플랫폼 현대화 |
+| 제작 효율 향상 | 약 2배 | 제작 플랫폼 초기 개발 |
+| 장애 복구 시간(MTTR) 단축 | 약 30% 단축 | 장애 대응 체계 구축 |
+| 모니터링 범위 확대 | 300% 확대 | 멀티 클라우드 모니터링 구축 |
 
-### 실무 경험
-
-<details>
-<summary><b>실무 프로젝트 10건 펼치기</b></summary>
+## 실무 프로젝트
 
 - **공공 MSA SaaS 플랫폼 구축** (2023.04 ~ 2024.09, 18개월) — Backend/Platform, FDE(기관별 적용·인증 대응)  
   NCP VPC, NKS(Kubernetes) 위에서 B2G/B2B SaaS를 MSA로 설계·구현했고, 공공 클라우드 보안 인증 취득 과정의 기술 대응을 총괄했습니다.  
@@ -74,13 +61,16 @@ AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 
   음성 파일과 STT 결과를 분석하는 cron 기반 ETL 파이프라인을 단독으로 구축했습니다.  
   오류 유형 분류·리포팅으로 분석 리드타임을 약 25% 단축하고, 오·미발송 원인을 상시 추적하는 체계를 만들었습니다.
 
-- **장애 대응 체계 구축** (2024.01 ~ 2024.03, 3개월) — Owner  
-  On-Premise, Azure, NCP에 분산된 서비스의 장애 유형을 분류하고 SEV 등급을 정의했습니다.  
-  분류, 전파, 복구, 보고 절차를 문서화해 전사 공통 프로세스로 정착시키고 장애 복구 시간(MTTR)을 약 30% 단축했습니다.
-
 - **제작 플랫폼 현대화** (2022.01 ~ 2023.04, 16개월) — Backend/Platform, Data(검색 동기화)  
   레거시 Django API를 재설계하고 데이터베이스를 MySQL에서 MariaDB로 마이그레이션했습니다. OpenSearch를 도입해 MySQL·MongoDB와 동기화했습니다.  
   Celery 비동기 처리와 Redis 캐싱을 더해 등록 시간 약 50% 단축, 작업 공정 약 30% 단축, 검색 오탐률 약 30% 감소에 기여했습니다.
+
+<details>
+<summary><b>다른 실무 프로젝트 6건 펼치기</b></summary>
+
+- **장애 대응 체계 구축** (2024.01 ~ 2024.03, 3개월) — Owner  
+  On-Premise, Azure, NCP에 분산된 서비스의 장애 유형을 분류하고 SEV 등급을 정의했습니다.  
+  분류, 전파, 복구, 보고 절차를 문서화해 전사 공통 프로세스로 정착시키고 장애 복구 시간(MTTR)을 약 30% 단축했습니다.
 
 - **접근성 전시 안내 서비스** (2020.07 ~ 2024.01) — Backend/Platform, FDE(전시 시설 적용·협력사 연동)  
   전시 시설용 안내 서비스 백엔드를 구축했습니다.  
@@ -104,20 +94,28 @@ AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 
 
 </details>
 
-### 개인 프로젝트
+## 개인 프로젝트
 
-- **[hy-home.k8s](https://github.com/buenhyden/hy-home.k8s)** (2025.11 ~ 현재): k3d(k3s) 멀티노드 클러스터를 ArgoCD App-of-Apps·ApplicationSet으로 선언형 관리합니다. Traefik·MetalLB, External Secrets Operator·OpenBao로 시크릿을 Git 밖에서 주입합니다. Istio 서비스 메시(mTLS)·Kiali, Argo Rollouts 카나리 배포와 AnalysisTemplate 자동 판정, cert-manager 인증서 관리를 적용했습니다.
-- **[hy-home.docker](https://github.com/buenhyden/hy-home.docker)** (2025.11 ~ 현재): 게이트웨이·인증·데이터·관측성·AI 등 13개 계층으로 나눈 Docker Compose 홈 인프라입니다. 이미지 태그 고정, cosign 서명, CI 품질 게이트와 CodeQL·Grype·SBOM 공급망 검사를 적용했습니다. pgBackRest·restic으로 Cloudflare R2 오프사이트 백업을 하고 PITR(시점 복구) 리허설을 통과했습니다. SearXNG·Crawl4AI·Firecrawl 검색 게이트웨이에 에이전트별 요청 한도를 두었습니다.
+Claude Code·Codex 같은 AI 코딩 에이전트와 사람이 같은 규칙으로 일하도록, AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 적용하고 있습니다.
+
 - **[vault-related-notes](https://github.com/buenhyden/vault-related-notes)** (2026.11 ~ 현재, v0.6.0): 열린 노트와 의미가 가까운 노트를 Qdrant 색인에서 찾아 보여 주는 TypeScript 기반 Obsidian 플러그인입니다. Ollama 임베딩과 로컬 의미 검색 CLI를 연동하고, GitHub Actions로 CI와 릴리스를 자동화했습니다.
 - **hy-home.llm-wiki** (2026.12 ~ 현재, 개발 중, 비공개 저장소): Git 저장소 문서를 수집·임베딩해 찾아 주는 지식 위키입니다. FastAPI·PostgreSQL 기반 API에 Ollama 임베딩과 Qdrant 벡터 검색을 단어 검색과 결합하고, 로컬 LLM으로 질문을 다른 검색어로 바꿔 찾습니다. 평가 질문 세트로 검색 품질을 측정합니다.
+- **[hy-home.k8s](https://github.com/buenhyden/hy-home.k8s)** (2025.11 ~ 현재): k3d(k3s) 멀티노드 클러스터를 ArgoCD App-of-Apps·ApplicationSet으로 선언형 관리합니다. Traefik·MetalLB, External Secrets Operator·OpenBao로 시크릿을 Git 밖에서 주입합니다. Istio 서비스 메시(mTLS)·Kiali, Argo Rollouts 카나리 배포와 AnalysisTemplate 자동 판정, cert-manager 인증서 관리를 적용했습니다.
+- **[hy-home.docker](https://github.com/buenhyden/hy-home.docker)** (2025.11 ~ 현재): 게이트웨이·인증·데이터·관측성·AI 등 13개 계층으로 나눈 Docker Compose 홈 인프라입니다. 이미지 태그 고정, cosign 서명, CI 품질 게이트와 CodeQL·Grype·SBOM 공급망 검사를 적용했습니다. pgBackRest·restic으로 Cloudflare R2 오프사이트 백업을 하고 PITR(시점 복구) 리허설을 통과했습니다. SearXNG·Crawl4AI·Firecrawl 검색 게이트웨이에 에이전트별 요청 한도를 두었습니다.
+
+<details>
+<summary><b>다른 개인 프로젝트 4건 펼치기</b></summary>
+
 - **[buenhyden.github.io](https://github.com/buenhyden/buenhyden.github.io)** (2025.01 ~ 현재): Next.js·TypeScript 정적 내보내기로 만든 한국어·영어 기술 블로그입니다. 검색 색인 생성, 콘텐츠 검사, GitHub Pages 배포와 릴리스를 GitHub Actions로 자동화했습니다.
 - **디자인 시스템** (2026.12 ~ 현재, 비공개 저장소): 디자인 토큰과 웹·모바일·데스크톱 UI를 npm 패키지로 배포합니다. 기술 블로그의 화면에도 이 패키지를 사용합니다.
 - **[hy-home.Learned](https://github.com/buenhyden/hy-home.Learned)** (2025.11 ~ 현재): Python·uv 기반으로 날짜별 학습 노트와 실험을 다시 실행할 수 있게 관리합니다.
 - **AI 에이전트 협업 프로젝트 템플릿** (2026.02 ~ 현재, 비공개 저장소): AGENTS.md·CLAUDE.md 진입점, Claude·Codex 어댑터, 문서 계약과 검증 스크립트를 CI와 연결한 SDLC 템플릿입니다. hy-home.llm-wiki도 이 템플릿으로 시작했습니다.
 
+</details>
+
 ## 기술 스택
 
-### 실무 숙련 (Production-Ready)
+실무에서 사용한 기술입니다.
 
 **Backend & API**  
 ![Python](https://img.shields.io/badge/Python-1C273B?style=flat-square&logo=python&logoColor=93B2D6) ![FastAPI](https://img.shields.io/badge/FastAPI-1C273B?style=flat-square&logo=fastapi&logoColor=93B2D6) ![Django](https://img.shields.io/badge/Django-1C273B?style=flat-square&logo=django&logoColor=93B2D6) ![Flask](https://img.shields.io/badge/Flask-1C273B?style=flat-square&logo=flask&logoColor=93B2D6) ![Node.js](https://img.shields.io/badge/Node.js-1C273B?style=flat-square&logo=node.js&logoColor=93B2D6) ![Express](https://img.shields.io/badge/Express-1C273B?style=flat-square&logo=express&logoColor=93B2D6) ![Sequelize](https://img.shields.io/badge/Sequelize-1C273B?style=flat-square&logo=sequelize&logoColor=93B2D6) ![Celery](https://img.shields.io/badge/Celery-1C273B?style=flat-square&logo=celery&logoColor=93B2D6)
@@ -131,8 +129,22 @@ AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 
 **Data Engineering & Analysis**  
 ![NumPy](https://img.shields.io/badge/NumPy-1C273B?style=flat-square&logo=numpy&logoColor=93B2D6) ![Pandas](https://img.shields.io/badge/Pandas-1C273B?style=flat-square&logo=pandas&logoColor=93B2D6) ![Pytest](https://img.shields.io/badge/Pytest-1C273B?style=flat-square&logo=pytest&logoColor=93B2D6) ![Jupyter](https://img.shields.io/badge/Jupyter-1C273B?style=flat-square&logo=jupyter&logoColor=93B2D6)
 
+## 최신 기술 블로그
+
+<!-- BLOG-POST-LIST:START -->
+- [Git에 적은 상태와 클러스터가 어긋났을 때](https://buenhyden.github.io/ko/entries/gitops-reconciliation/) (2026-12-29)
+- [99.9%라는 목표 앞에 먼저 정할 것](https://buenhyden.github.io/ko/entries/sli-slo-and-error-budgets/) (2026-12-29)
+- [필드 하나를 바꿔도 소비자는 동시에 바뀌지 않는다](https://buenhyden.github.io/ko/entries/schema-evolution-compatibility/) (2026-12-25)
+- [트랜잭션은 어디까지 묶어야 할까](https://buenhyden.github.io/ko/entries/transaction-boundaries/) (2026-12-25)
+- [인덱스 순서를 정하기 전에 쿼리부터 본다](https://buenhyden.github.io/ko/entries/sql-index-design/) (2026-12-24)
+<!-- BLOG-POST-LIST:END -->
+
+## 학습 중인 기술
+
+실무 경험을 다듬으면서, 새로운 기술 영역을 병행 학습하고 있습니다.
+
 <details>
-<summary><b>탐구 및 학습 중인 기술 펼치기</b></summary>
+<summary><b>학습 중인 기술 목록 펼치기</b></summary>
 
 **AI & ML (AI Agents & LLMOps)**  
 ![Ollama](https://img.shields.io/badge/Ollama-1C273B?style=flat-square&logo=ollama&logoColor=93B2D6) ![Qdrant](https://img.shields.io/badge/Qdrant-1C273B?style=flat-square&logo=qdrant&logoColor=93B2D6) ![LangChain](https://img.shields.io/badge/LangChain-1C273B?style=flat-square&logo=langchain&logoColor=93B2D6) ![LangGraph](https://img.shields.io/badge/LangGraph-1C273B?style=flat-square&logo=langchain&logoColor=93B2D6) ![CrewAI](https://img.shields.io/badge/CrewAI-1C273B?style=flat-square&logo=crewai&logoColor=93B2D6) ![MCP](https://img.shields.io/badge/MCP-1C273B?style=flat-square&logo=anthropic&logoColor=93B2D6)
@@ -155,12 +167,8 @@ AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 
 
 </details>
 
-## 요즘 집중하고 있는 것들
-
 <details>
 <summary><b>학습 주제와 목표 펼치기</b></summary>
-
-실무 경험을 다듬으면서, 새로운 기술 영역을 병행 학습하고 있습니다.
 
 **AI / ML & LLMOps**
 
@@ -227,17 +235,7 @@ AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 
 
 </details>
 
-## 최신 기술 블로그
-
-<!-- BLOG-POST-LIST:START -->
-- [Git에 적은 상태와 클러스터가 어긋났을 때](https://buenhyden.github.io/ko/entries/gitops-reconciliation/) (2026-12-29)
-- [99.9%라는 목표 앞에 먼저 정할 것](https://buenhyden.github.io/ko/entries/sli-slo-and-error-budgets/) (2026-12-29)
-- [필드 하나를 바꿔도 소비자는 동시에 바뀌지 않는다](https://buenhyden.github.io/ko/entries/schema-evolution-compatibility/) (2026-12-25)
-- [트랜잭션은 어디까지 묶어야 할까](https://buenhyden.github.io/ko/entries/transaction-boundaries/) (2026-12-25)
-- [인덱스 순서를 정하기 전에 쿼리부터 본다](https://buenhyden.github.io/ko/entries/sql-index-design/) (2026-12-24)
-<!-- BLOG-POST-LIST:END -->
-
-## GitHub Stats
+## GitHub 활동
 
 <div align="center">
 
