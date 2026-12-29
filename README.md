@@ -91,7 +91,7 @@ AGENTS.md 기반 거버넌스와 검증 자동화를 개인 저장소 전반에 
   분류, 전파, 복구, 보고 절차를 문서화해 전사 공통 프로세스로 정착시키고 장애 복구 시간(MTTR)을 약 30% 단축했습니다.
 
 - **제작 플랫폼 현대화** (2022.01 ~ 2023.04, 16개월) — Backend/Platform, Data(검색 동기화)  
-  레거시 Django API를 재설계하고 OpenSearch를 도입해 MySQL·MongoDB와 동기화했습니다.  
+  레거시 Django API를 재설계하고 데이터베이스를 MySQL에서 MariaDB로 마이그레이션했습니다. OpenSearch를 도입해 MySQL·MongoDB와 동기화했습니다.  
   Celery 비동기 처리와 Redis 캐싱을 더해 등록 시간 약 50% 단축, 작업 공정 약 30% 단축, 검색 오탐률 약 30% 감소에 기여했습니다.
 
 - **접근성 전시 안내 서비스** (2020.07 ~ 2024.01) — Backend/Platform, FDE(전시 시설 적용·협력사 연동)  
