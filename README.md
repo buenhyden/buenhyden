@@ -133,11 +133,11 @@ Claude Code·Codex 같은 AI 코딩 에이전트와 사람이 같은 규칙으�
 ## 최신 기술 블로그
 
 <!-- BLOG-POST-LIST:START -->
+- [최악은 O, 최선은 Ω라고 외우면 틀린다](https://buenhyden.github.io/ko/entries/big-o-is-not-worst-case/) (2026-12-30)
+- [기호를 지키려다 읽을 수 없게 만든 노트](https://buenhyden.github.io/ko/entries/keeping-symbols-readable/) (2026-12-30)
 - [Git에 적은 상태와 클러스터가 어긋났을 때](https://buenhyden.github.io/ko/entries/gitops-reconciliation/) (2026-12-29)
 - [99.9%라는 목표 앞에 먼저 정할 것](https://buenhyden.github.io/ko/entries/sli-slo-and-error-budgets/) (2026-12-29)
 - [필드 하나를 바꿔도 소비자는 동시에 바뀌지 않는다](https://buenhyden.github.io/ko/entries/schema-evolution-compatibility/) (2026-12-25)
-- [트랜잭션은 어디까지 묶어야 할까](https://buenhyden.github.io/ko/entries/transaction-boundaries/) (2026-12-25)
-- [인덱스 순서를 정하기 전에 쿼리부터 본다](https://buenhyden.github.io/ko/entries/sql-index-design/) (2026-12-24)
 <!-- BLOG-POST-LIST:END -->
 
 ## 학습 중인 기술
